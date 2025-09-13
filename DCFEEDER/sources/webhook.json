@@ -1,0 +1,23 @@
+{
+  "webhooks": [
+    {
+      "ArothScans": [
+        {
+          "Feedurl": "https://arothscans.com/feed/",
+          "isEnable": false,
+          "NotifiWebhook": {
+            "name": "Ana Discord Webhook",
+            "url": "https://discord.com/api/webhooks/1353675980115279985/xuhKa1dIRaKk2QvcbQRt7AoO5o2Sm7r0hmsle5hpc2vwEjO1HrmDdbo4BLFNMla5x5LP",
+            "type": "discord"
+          },
+          "StatusWebhook": {
+            "name": "Durum Webhook",
+            "url": "https://discord.com/api/webhooks/1352730223707295744/nKzI1J3JvQNJab_xh_VC_Bt9glHxOY-7NDlpLv6rAuyELbO4d3FKVJBDHZpvtSRfKurU",
+            "messageId": "1352730389566722111",
+            "type": "status"
+          }
+        }
+      ]
+    }
+  ]
+}

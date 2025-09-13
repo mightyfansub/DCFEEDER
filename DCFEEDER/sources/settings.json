@@ -1,0 +1,15 @@
+{
+  "general": {
+    "autoStart": true,
+    "checkInterval": 5,
+    "maxRetries": 3,
+    "logLevel": "info",
+    "maxFeedCount": 10,
+    "language": "Türkçe"
+  },
+  "backup": {
+    "enabled": true,
+    "interval": 24,
+    "maxBackups": 7
+  }
+}

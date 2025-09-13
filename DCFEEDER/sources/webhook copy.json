@@ -1,0 +1,61 @@
+{
+  "webhooks": [
+    {
+      "ArazNovel": [
+        {
+          "Feedurl": "https://araznovel.com/feed/manga-chapters",
+          "isEnable": true,
+          "NotifiWebhook": {
+            "name": "Ana Discord Webhook",
+            "url": "https://discord.com/api/webhooks/1349002583884169228/Tcg1xWTdxEtcx7vlR4stkfI8ErhU0MCuyIPYBgevmXQNwECG_hwCYWAZUXejDhzBxviX",
+            "type": "discord"
+          },
+          "StatusWebhook": {
+            "name": "Durum Webhook",
+            "url": "https://discord.com/api/webhooks/1348993464620285993/nr0W0c4k7r7DGLxTM0m6EnhccWxLj0-nD8hlV5Bk8e2wSEGTnXn9Z0lp2NLs_PdZrH4V",
+            "messageId": "1348994033812508754",
+            "type": "status"
+          }
+        }
+      ]
+    },
+    {
+      "Holyscans": [
+        {
+          "Feedurl": "https://holyscans.com.tr/feed/manga-chapters",
+          "isEnable": false,
+          "NotifiWebhook": {
+            "name": "Ana Discord Webhook",
+            "url": "https://discord.com/api/webhooks/1329920525392281643/6i4yK_gpzFQ2zxbDFNcxoeo1mos4YzPcCXKI2Nn3aCoVYW_HJP9Pye7qTrqYxrB3OCBP",
+            "type": "discord"
+          },
+          "StatusWebhook": {
+            "name": "Durum Webhook",
+            "url": "https://discord.com/api/webhooks/1329920525392281643/6i4yK_gpzFQ2zxbDFNcxoeo1mos4YzPcCXKI2Nn3aCoVYW_HJP9Pye7qTrqYxrB3OCBP",
+            "messageId": "1329927589464248391",
+            "type": "status"
+          }
+        }
+      ]
+    },
+    {
+      "Adumanga": [
+        {
+          "Feedurl": "https://adumanga.com/feed/",
+          "NotifiWebhook": {
+            "name": "Ana Discord Webhook",
+            "url": "https://discord.com/api/webhooks/1329920525392281643/6i4yK_gpzFQ2zxbDFNcxoeo1mos4YzPcCXKI2Nn3aCoVYW_HJP9Pye7qTrqYxrB3OCBP",
+            "type": "discord"
+          },
+          "StatusWebhook": {
+            "name": "Durum Webhook",
+            "url": "https://discord.com/api/webhooks/1329920525392281643/6i4yK_gpzFQ2zxbDFNcxoeo1mos4YzPcCXKI2Nn3aCoVYW_HJP9Pye7qTrqYxrB3OCBP",
+            "messageId": "1329927589464248391",
+            "type": "status"
+          },
+          "isEnable": false
+        }
+      ]
+    }
+  ]
+}

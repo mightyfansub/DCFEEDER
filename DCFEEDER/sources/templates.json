@@ -1,0 +1,58 @@
+{
+  "ArothScans": [
+    {
+      "notification": {
+        "title": "{title} Yayında!",
+        "description": "ArothScans İyi okumalar dileriz!",
+        "color": "#ff0000",
+        "authorName": "Aroth Scans",
+        "authorUrl": "https://arothscans.com/",
+        "authorIcon": "https://i.ibb.co/8Lfkdmqt/pp5.png",
+        "footerText": "Tepki ve Yorum yapmayı unutmayınız!",
+        "footerIcon": "https://i.ibb.co/8Lfkdmqt/pp5.png",
+        "generalMention": {
+          "name": "AktifOkur",
+          "key": "1332051171140960358"
+        }
+      },
+      "status": {
+        "title": "Bot Çalışıyor",
+        "description": "BOT {time} Saniyedir Çalışıyor",
+        "color": "#047fff",
+        "authorName": "ArothScansKöle",
+        "authorUrl": "https://arothscans.com/",
+        "authorIcon": "https://i.hizliresim.com/7dkt3xi.png",
+        "footerText": "https://arothscans.com/",
+        "footerIcon": "https://i.hizliresim.com/7dkt3xi.png"
+      }
+    }
+  ],
+  "69Manga": [
+    {
+      "notification": {
+        "title": "{title} Yayında!",
+        "description": "Tepki ve Yorum bırakmayı unutmayın! - İyi okumalar dileriz!",
+        "color": "#ffffff",
+        "authorName": "69Manga - Yeni Bölüm!",
+        "authorUrl": "",
+        "authorIcon": "https://images-ext-1.discordapp.net/external/OqUA5klttf3731huWFkFpwLrhsKDkJTRtwKCZAK8ZAQ/https/69manga.net/wp-content/uploads/2025/04/69manga.png?format=webp&quality=lossless",
+        "footerText": "",
+        "footerIcon": "",
+        "generalMention": {
+          "name": "Günahkar",
+          "key": "1364921127645872189"
+        }
+      },
+      "status": {
+        "title": "Bot Çalışıyor",
+        "description": "BOT {time} Saniyedir Çalışıyor",
+        "color": "#047fff",
+        "authorName": "69MangaKöle",
+        "authorUrl": "https://www.araznovel.com/",
+        "authorIcon": "https://araznovel.com/wp-content/uploads/2023/08/cropped-XPoO67.png",
+        "footerText": "https://www.araznovel.com/",
+        "footerIcon": "https://araznovel.com/wp-content/uploads/2023/08/cropped-XPoO67.png"
+      }
+    }
+  ]
+}
